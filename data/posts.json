@@ -1,62 +1,62 @@
 {
-  "updated_at": "2026-11-29T11:33:05.283Z",
+  "updated_at": "2026-11-30T12:58:42.706Z",
   "channel": "Idolvpn",
   "source": "https://t.me/s/Idolvpn",
   "posts": [
     {
-      "id": "31936",
-      "date": "2026-11-29T08:36:31+00:00",
-      "link": "https://t.me/IDOLvpn/31936",
-      "text": "📡 ARISTA SCANNER\n اسکنر حرفه‌ای IPv4 و IPv6 برای Termux  \n💠 نصب یک‌باره، اجرای همیشگی:\nبا کپی و اجرای کد:\ncurl -o $PREFIX/bin/arista https://raw.githubusercontent.com/aristapanell-cell/AristaScanner/main/arista.sh\nchmod +x $PREFIX/bin/arista\nclear && arista\n🔹 دفعات بعد فقط کافیه تایپ کنی:\narista\n✨ قابلیت‌ها:\n— اسکن ۱۰ آیپی برتر IPv4 و IPv6 به همراه پورت  \n— نمایش وضعیت اتصال: FAST / GOOD / SLOW / DOWN  \n— خروجی شفاف با دو جدول مجزا (IP:PORT و IP ONLY)  \n— منوی ساده و حرفه‌ای با امکان برگشت و خروج",
+      "id": "32000",
+      "date": "2026-11-30T11:37:56+00:00",
+      "link": "https://t.me/IDOLvpn/32000",
+      "text": "🆅︎🅿︎🅽︎ 🆃︎🅾︎ 🅶︎🅴︎🆃︎🅷︎🅴︎🆁︎ pinned an audio file",
       "hasPhoto": false
     },
     {
-      "id": "31935",
-      "date": "2026-11-29T08:36:31+00:00",
-      "link": "https://t.me/IDOLvpn/31935",
-      "text": "بامرورگر باز کنید\n⚡️بروزرسانی اسکنر آریستا | Arista Scanner+\n━━━━━━━━━━━━━━━━━━━━\n🔍 اسکنر هوشمند IP با ترکیب قدرتمند WebSocket و HTTPS\n✨ ویژگی‌ها:\n⚡ موتور هیبرید (WS + HTTPS) با دقت ۹۹٪\n🚀 همزمانی هوشمند تا ۸۰ رشته\n📊 آمار زنده: بهترین، میانگین و کیفیت پینگ\n🛡 اعتبارسنجی سختگیرانه IPv4 + محافظت از حافظه\n📁 پشتیبانی از CIDR، بازه و لیست دستی\n📄 خروجی TXT / CSV استاندارد (سازگار با Excel)\n📋 کپی سریع لیست IPهای سالم\n🎨 رابط کاربری مدرن و کاملاً واکنش‌گرا\n🔐 نسخه جدید با اصلاحات امنیتی:\n✅ جلوگیری از XSS در نمایش نتایج\n✅ محدودیت گسترش رنج (ضد DoS)\n✅ گزارش دقیق ورودی‌های نامعتبر\n━━━━━━━━━━━━━━━━━━━━\n📌 راهنمای استفاده:\n1️⃣  VPN / فیلترشکن رو کاملاً خاموش کن ⛔️\n2️⃣ فایل رو توی مرورگر باز کن (Chrome / Firefox / Edge)\n3️⃣ لیست IP یا رنج رو وارد کن و «شروع اسکن» رو بزن\n⚠️ توجه: اسکن باید بدون VPN انجام بشه، در غیر این صورت نتایج واقعی نخواهد بود\n━━━━━━━━━━━━━━━━━━━━\nاجرای اسکن در ترموکس👇",
+      "id": "31998",
+      "date": "2026-11-30T11:37:18+00:00",
+      "link": "https://t.me/IDOLvpn/31998",
+      "text": "📣 این سایت هزاران ابزار هوش مصنوعی رو یکجا جمع کرده! \n🎬آموزش و معرفی از کانال یوتوب \nDrasfanehbanitalebi\n🔧از ابزارهای تولید تصویر و ویدیو گرفته تا AI Agentها، ابزارهای برنامه‌نویسی، تولید محتوا و اتوماسیون، کلی ابزار مختلف برای کشف کردن وجود داره.🔩\n⛓اگر به هوش مصنوعی، ابزارهای AI، تولید محتوا و تکنولوژی‌های جدید علاقه داری، این ویدیو رو از دست نده!⛏\n🔗 سایت معرفی‌شده:\nhttps://theresanaiforthat.com/\n🧪@IDOLvpn\n🔬@IDOLvpn_group\n🔭@a_c_official\n♡ ㅤ    ❍ㅤ    ⎙ㅤ  ⌲             \nˡᶦᵏᵉ  ᶜᵒᵐᵐᵉⁿᵗ  ˢᵃᵛᵉ  ˢʰᵃʳᵉ",
       "hasPhoto": false
     },
     {
-      "id": "31933",
-      "date": "2026-11-29T08:15:29+00:00",
-      "link": "https://t.me/IDOLvpn/31933",
-      "text": "💠 پژوهشگران از انتشار مدل‌های هوش مصنوعی آلوده به بدافزار در Hugging Face خبر دادند\n \n🔸 گزارشی امنیتی مدعی شده در بررسی بیش از ۳.۲ میلیون مخزن عمومی Hugging Face، پنج مدل آلوده با فرمت GGUF شناسایی شده‌اند که در مجموع حدود ۲۴۲۸ بار دانلود شده‌اند.\n🔹 روش حمله شامل قراردادن دستورهای مخرب در قالب گفت‌وگوی مدل یا مخفی‌کردن فایل اجرایی در بخش‌های اضافی فایل GGUF است. برخی از این دستورها می‌توانند کاربران یا ایجنت‌های برنامه‌نویسی را به اجرای اسکریپت‌های مخرب ترغیب کنند. این یافته اهمیت بررسی منبع مدل‌ها و پرهیز از اجرای دستورهای ناشناس را نشان می‌دهد؛ اما جزئیات گزارش هنوز به تأیید مستقل منابع معتبر امنیتی نیاز دارد.\n \n🔏@IDOLvpn\n🔒@IDOLvpn_group\n🔐@a_c_official\n♡ ㅤ    ❍ㅤ    ⎙ㅤ  ⌲             \nˡᶦᵏᵉ  ᶜᵒᵐᵐᵉⁿᵗ  ˢᵃᵛᵉ  ˢʰᵃʳᵉ",
+      "id": "31997",
+      "date": "2026-11-30T11:31:01+00:00",
+      "link": "https://t.me/IDOLvpn/31997",
+      "text": "🆅︎🅿︎🅽︎ 🆃︎🅾︎ 🅶︎🅴︎🆃︎🅷︎🅴︎🆁︎ pinned a video",
+      "hasPhoto": false
+    },
+    {
+      "id": "31995",
+      "date": "2026-11-30T11:29:37+00:00",
+      "link": "https://t.me/IDOLvpn/31995",
+      "text": "🎥این ایجنت هوش مصنوعی کاملاً رایگانه! (Claude Opus 5.5 بدون اشتراک)\n🎙از idolvpn :به محض اینکه پلت فرم قابل نصب برای اندروید که بگفته سازنده اون در استور ها قرار بگیره ،به طبع اون در کانال هم فرستاده میشه🔭\n🔧تمام مدل‌های عالی هوش مصنوعی رو فقط با دیدن تبلیغات بدون پرداخت پول میشه استفاده کرد 🔩\n🎬آموزش از کانال یوتوبfusideorg\n🧪@IDOLvpn\n🔬@IDOLvpn_group\n🔭@a_c_official\n♡ ㅤ    ❍ㅤ    ⎙ㅤ  ⌲             \nˡᶦᵏᵉ  ᶜᵒᵐᵐᵉⁿᵗ  ˢᵃᵛᵉ  ˢʰᵃʳᵉ",
+      "hasPhoto": false
+    },
+    {
+      "id": "31994",
+      "date": "2026-11-30T11:21:49+00:00",
+      "link": "https://t.me/IDOLvpn/31994",
+      "text": "🆅︎🅿︎🅽︎ 🆃︎🅾︎ 🅶︎🅴︎🆃︎🅷︎🅴︎🆁︎ pinned a video",
+      "hasPhoto": false
+    },
+    {
+      "id": "31992",
+      "date": "2026-11-30T11:21:30+00:00",
+      "link": "https://t.me/IDOLvpn/31992",
+      "text": "🎥 با مدل magi-2 بینهایت ویدیو بساز!\n📡سایت اول\n🔗https://magi2.com​\n📡سایت دوم\n🔗https://vidmuse.ai​\n🎬آموزش از کانال یوتوب aistudio\n♟@IDOLvpn\n🎲@IDOLvpn_group\n🎯@a_c_official\n♡ ㅤ    ❍ㅤ    ⎙ㅤ  ⌲             \nˡᶦᵏᵉ  ᶜᵒᵐᵐᵉⁿᵗ  ˢᵃᵛᵉ  ˢʰᵃʳᵉ",
+      "hasPhoto": false
+    },
+    {
+      "id": "31990",
+      "date": "2026-11-30T11:03:31+00:00",
+      "link": "https://t.me/IDOLvpn/31990",
+      "text": "💠چت‌جی‌پی‌تی چهار ساله شد؛ ابزار شگفت‌انگیزی که آینده فناوری را تغییر داد\n🔸چهار سال از روزی که شرکت OpenAI ابزاری ساده برای گفت‌وگو با هوش مصنوعی را به‌عنوان یک پروژه پیش‌نمایش تحقیقاتی رایگان در دسترس عموم قرار داد، می‌گذرد. این ابزار که با نام ChatGPT معرفی شد و ابتدا بر پایه مدل GPT-3.5 کار می‌کرد، تنها در پنج روز نخست از مرز یک میلیون کاربر عبور کرد.\n🔹این پلتفرم در طول چهار سال گذشته با بیش از ۱۲ به‌روزرسانی اساسی، از یک چت‌بات متنی ساده به دستیاری همه‌فن‌حریف تبدیل شده است. طبق آخرین آمارهای ثبت‌شده، اکنون حدود ۱.۲ میلیارد کاربر هفتگی و بیش از ۵۰ میلیون مشترک پولی از این سرویس استفاده می‌کنند.\n♟@IDOLvpn\n🎲@IDOLvpn_group\n🎯@a_c_official\n♡ ㅤ    ❍ㅤ    ⎙ㅤ  ⌲             \nˡᶦᵏᵉ  ᶜᵒᵐᵐᵉⁿᵗ  ˢᵃᵛᵉ  ˢʰᵃʳᵉ",
       "hasPhoto": true
     },
     {
-      "id": "31930",
-      "date": "2026-11-29T08:13:35+00:00",
-      "link": "https://t.me/IDOLvpn/31930",
-      "text": "🔧ابزار Firefox Multi-Account Containers: جداسازی حساب‌ها در یک مرورگر🔩\n🪛وقتی با یک مرورگر چند حساب (Gmail شخصی، Gmail کاری، حساب بانکی) را باز می‌کنی، همه‌ی آن‌ها کوکی و session مشترک دارند. سایت‌ها می‌توانند بفهمند که این حساب‌ها متعلق به یک نفر است. Firefox Containers این مشکل را حل می‌کند.🪚\n🛠سرویس Firefox Multi-Account Containers (رایگان، اوپن‌سورس): افزونه‌ی Firefox برای جداسازی کوکی‌ها و session‌ها بین تب‌ها. آدرس: addons.mozilla.org/firefox/addon/multi-account-containers\n🔨ابزار Firefox Containers به تو اجازه می‌دهد برای هر دسته از سایت‌ها یک \"container\" (محفظه) جدا بسازی: کار، شخصی، خرید، بانکداری. هر container کوکی‌ها و session‌های خودش را دارد و بین containerها اشتراکی نیست.\n🧰مزایا:\n🟢 مورد حریم خصوصی: Facebook نمی‌تواند ببیند که در تب دیگر به Gmail لاگین هستی.\n⚪️ مورد امنیت: اگر یک سایت در container \"کار\" هک شود، container \"بانک\" تحت تأثیر قرار نمی‌گیرد.\n⚫️ مورد سازمان‌دهی: هر نوع فعالیت در container خودش، با رنگ و نام جدا.\n🟣پشتیبانی از مرورگرها: فقط Firefox (و مشتقات آن مثل LibreWolf). Chrome و Brave این امکان را ندارند.\n🔵جایگزین‌ها: Brave Shields (بلوک کردن cross-site tracking، ولی جداسازی کامل نیست)، Chrome Profiles (جداسازی کامل، ولی نیاز به تغییر پروفایل).\n☑️نکته: Firefox Containers را با افزونه‌ی \"Facebook Container\" (اوپن‌سورس، توسط Mozilla) ترکیب کن تا Facebook به‌طور کامل از بقیه‌ی مرور جدا شود.\n🔘نقل از کانال Shahincrafto\n◾️@IDOLvpn\n▫️@IDOLvpn_group\n▪️@a_c_official\n♡ ㅤ    ❍ㅤ    ⎙ㅤ  ⌲             \nˡᶦᵏᵉ  ᶜᵒᵐᵐᵉⁿᵗ  ˢᵃᵛᵉ  ˢʰᵃʳᵉ",
-      "hasPhoto": false
-    },
-    {
-      "id": "31928",
-      "date": "2026-11-29T07:53:37+00:00",
-      "link": "https://t.me/IDOLvpn/31928",
-      "text": "📣چت‌جی‌پی‌تی به‌صورت پیش‌فرض روی لپ‌تاپ‌های لنوو نصب می‌شود\n💻لنوو نصب پیش‌فرض اپلیکیشن ChatGPT را روی برخی کامپیوترهای مجهز به ویندوز ۱۱ آغاز کرد. تمرکز اولیه‌ی این طرح روی محصولات تجاری و سازمانی است و کاربران می‌توانند اپلیکیشن دسکتاپ را مستقیما از منوی استارت اجرا کنند.\n💻@IDOLvpn\n⌨@IDOLvpn_group\n🖲@a_c_official\n♡ ㅤ    ❍ㅤ    ⎙ㅤ  ⌲             \nˡᶦᵏᵉ  ᶜᵒᵐᵐᵉⁿᵗ  ˢᵃᵛᵉ  ˢʰᵃʳᵉ",
-      "hasPhoto": true
-    },
-    {
-      "id": "31926",
-      "date": "2026-11-29T07:52:11+00:00",
-      "link": "https://t.me/IDOLvpn/31926",
-      "text": "📣انتشار نسخه بتا مهسا ان جی \nRelease v19-(1405-9-7) ·\n📢دو ساعت پیش \nGFW-knocker/MahsaNG\n🔗لینک گیت هاب پروژه \n \n🧩https://github.com/GFW-knocker/MahsaNG/releases/tag/v19-(1405-9-7)\n♟@IDOLvpn\n🎲@IDOLvpn_group\n🎯@a_c_official\n♡ ㅤ    ❍ㅤ    ⎙ㅤ  ⌲             \nˡᶦᵏᵉ  ᶜᵒᵐᵐᵉⁿᵗ  ˢᵃᵛᵉ  ˢʰᵃʳᵉ",
-      "hasPhoto": false
-    },
-    {
-      "id": "31923",
-      "date": "2026-11-29T07:29:52+00:00",
-      "link": "https://t.me/IDOLvpn/31923",
-      "text": "🧪انبار؛ راه‌اندازی تونل DNS شخصی برای عبور از قطعی اینترنت\n🔬پروژه Unbar از دو بخش مکمل تشکیل شده که کنار هم یک راهکار ارتباطی مبتنی بر DNS Tunneling رو ایجاد می‌کنن:\nUnbar Client: \n📱اپلیکیشن کلاینت برای Android و iOS\nUnbar Server: \n⛓اسکریپت راه‌اندازی سرور اختصاصی روی VPS لینوکس\n🔧در این روش، ترافیک اینترنت داخل درخواست‌های DNS کپسوله می‌شه و از طریق دامنه و سرور اختصاصی شما انتقال پیدا می‌کنه. \n🔨هدف اصلی پروژه، فراهم کردن امکان ارتباط در شرایطیه که اینترنت مستقیم مسدود شده اما مسیر DNS همچنان در دسترسه.\n🔍وب‌سایت:\n🎺🧩https://unbar.cc\n📱کلاینت موبایل:\n🧩https://github.com/viahamed/unbar\nراه‌اندازی سرور:\nhttps://github.com/viahamed/unbar-server\n♟@IDOLvpn\n🎲@IDOLvpn_group\n🎯@a_c_official\n♡ ㅤ    ❍ㅤ    ⎙ㅤ  ⌲             \nˡᶦᵏᵉ  ᶜᵒᵐᵐᵉⁿᵗ  ˢᵃᵛᵉ  ˢʰᵃʳᵉ",
-      "hasPhoto": true
-    },
-    {
-      "id": "31921",
-      "date": "2026-11-29T07:26:32+00:00",
-      "link": "https://t.me/IDOLvpn/31921",
-      "text": "🎥معرفی UAC SNI Spoofer؛ سه موتور اتصال در یک اپلیکیشن اندرویدی!\n🔹آموزش از کانال یوتوب mobamoz \n🔹از idolvpn:قبلا آموزش و معرفی قرارداده شده ولی گفتم شاید یه عده ندیده باشن.\n \n🔹اسمش UAC SNI Spoofer هست و سه موتور اتصال مختلف داره:\n🚀 Xray با پشتیبانی از VLESS، VMess و Trojan\n🧅 Tor با پل‌های WebTunnel\n⚡️ UAC PoW با ترکیب Aether، WARP و Psiphon\n🔷از قابلیت‌های جذابش:\n🔹 انتخاب خودکار بهترین کانفیگ\n🔹 تست پینگ و جایگزینی خودکار کانفیگ\n🔹 پشتیبانی از کانفیگ شخصی\n🔹 قابلیت Split Tunneling\n🔹 نمایش زنده وضعیت اتصال و ترافیک\n🔹 رابط کاربری فارسی\n📥 مشاهده پروژه و دانلود:\nhttps://github.com/Floxu1/UAC-SNI-Spoofer-Android/\n🔗ویدیو در یوتیوب \n🔹https://youtu.be/cEuV0CJCwDk\n◾️@IDOLvpn\n▫️@IDOLvpn_group\n▪️@a_c_official\n♡ ㅤ    ❍ㅤ    ⎙ㅤ  ⌲             \nˡᶦᵏᵉ  ᶜᵒᵐᵐᵉⁿᵗ  ˢᵃᵛᵉ  ˢʰᵃʳᵉ",
+      "id": "31987",
+      "date": "2026-11-30T11:01:33+00:00",
+      "link": "https://t.me/IDOLvpn/31987",
+      "text": "🚀 FREE $200 Deepgram Credit!\nGet $200 in free credits when you sign up for Deepgram—a powerful AI platform for Speech-to-Text (STT), Text-to-Speech (TTS), and voice AI development. No credit card is required to get started.\n✅ How to claim:\nSign up for a free account: https://console.deepgram.com/signup\nYour new account will receive $200 in promotional credits.\nStart building and testing AI voice applications right away.\n💡 The free credit can be used to explore Deepgram's APIs for transcription, text-to-speech, and other voice AI features. According to Deepgram, the promotional credit does not expire until it is used.\n❇️@IDOLvpn\n✳️@IDOLvpn_group\n✅@a_c_official\n♡ ㅤ    ❍ㅤ    ⎙ㅤ  ⌲             \nˡᶦᵏᵉ  ᶜᵒᵐᵐᵉⁿᵗ  ˢᵃᵛᵉ  ˢʰᵃʳᵉ",
       "hasPhoto": false
     }
   ]
